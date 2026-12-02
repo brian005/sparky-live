@@ -3,27 +3,24 @@
   "period": 5,
   "games": 9,
   "goals": 57,
-  "notFinal": [
-    "MIN@ANA (CRIT)",
-    "VGK@LAK (CRIT)"
-  ],
+  "notFinal": [],
   "teams": {
     "5c6dwdhkmo319aqw": {
-      "eligible": 10,
-      "scored": 8,
+      "eligible": 11,
+      "scored": 9,
       "g": 5,
-      "a": 3,
-      "a1": 0,
+      "a": 4,
+      "a1": 1,
       "a2": 3,
       "pp": 4,
       "en": 0,
-      "gp": 8,
+      "gp": 10,
       "games": {
         "CGY@DET": 2,
         "FLA@NYI": 1,
         "COL@BOS": 1,
         "BUF@EDM": 2,
-        "MIN@ANA": 2
+        "MIN@ANA": 3
       }
     },
     "djdo03kcmo319aqw": {
@@ -51,7 +48,7 @@
       "a2": 1,
       "pp": 1,
       "en": 1,
-      "gp": 7,
+      "gp": 8,
       "games": {
         "CGY@DET": 2,
         "FLA@NYI": 2,
@@ -68,7 +65,7 @@
       "a2": 2,
       "pp": 2,
       "en": 1,
-      "gp": 6,
+      "gp": 8,
       "games": {
         "SJS@NJD": 1,
         "BUF@EDM": 2,
@@ -85,7 +82,7 @@
       "a2": 1,
       "pp": 1,
       "en": 0,
-      "gp": 3,
+      "gp": 5,
       "games": {
         "FLA@NYI": 1,
         "MIN@ANA": 2
@@ -375,9 +372,9 @@
     "04xec": {
       "team": "5c6dwdhkmo319aqw",
       "name": "Matt Boldy",
-      "pts": 1,
+      "pts": 2,
       "g": 1,
-      "a1": 0,
+      "a1": 1,
       "a2": 0,
       "pp": 0,
       "en": 0,
