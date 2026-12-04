@@ -2,12 +2,8 @@
   "date": "2026-12-03",
   "period": 5,
   "games": 12,
-  "goals": 70,
-  "notFinal": [
-    "DAL@SEA (CRIT)",
-    "UTA@VGK (CRIT)",
-    "MIN@LAK (LIVE)"
-  ],
+  "goals": 74,
+  "notFinal": [],
   "teams": {
     "5c6dwdhkmo319aqw": {
       "eligible": 10,
@@ -18,7 +14,7 @@
       "a2": 2,
       "pp": 0,
       "en": 0,
-      "gp": 7,
+      "gp": 9,
       "games": {
         "WSH@EDM": 4,
         "MIN@LAK": 2
@@ -33,7 +29,7 @@
       "a2": 1,
       "pp": 2,
       "en": 1,
-      "gp": 10,
+      "gp": 11,
       "games": {
         "SJS@NYR": 1,
         "CBJ@CAR": 2,
@@ -51,7 +47,7 @@
       "a2": 1,
       "pp": 2,
       "en": 0,
-      "gp": 10,
+      "gp": 12,
       "games": {
         "FLA@TOR": 1,
         "NJD@OTT": 1,
@@ -70,7 +66,7 @@
       "a2": 3,
       "pp": 3,
       "en": 1,
-      "gp": 8,
+      "gp": 12,
       "games": {
         "NJD@OTT": 2,
         "SJS@NYR": 5,
@@ -91,7 +87,7 @@
       "a2": 1,
       "pp": 1,
       "en": 0,
-      "gp": 6,
+      "gp": 8,
       "games": {
         "FLA@TOR": 1,
         "NJD@OTT": 2,
@@ -108,7 +104,7 @@
       "a2": 2,
       "pp": 0,
       "en": 0,
-      "gp": 6,
+      "gp": 8,
       "games": {
         "NJD@OTT": 1,
         "CHI@NSH": 2,
