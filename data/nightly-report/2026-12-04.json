@@ -3,9 +3,7 @@
   "period": 5,
   "games": 4,
   "goals": 29,
-  "notFinal": [
-    "SEA@ANA (CRIT)"
-  ],
+  "notFinal": [],
   "teams": {
     "5c6dwdhkmo319aqw": {
       "eligible": 4,
@@ -28,7 +26,7 @@
       "a2": 2,
       "pp": 3,
       "en": 2,
-      "gp": 5,
+      "gp": 6,
       "games": {
         "SJS@NYI": 1,
         "CHI@STL": 3,
@@ -59,7 +57,7 @@
       "a2": 0,
       "pp": 1,
       "en": 0,
-      "gp": 2,
+      "gp": 3,
       "games": {
         "SEA@ANA": 2
       }
@@ -73,7 +71,7 @@
       "a2": 1,
       "pp": 2,
       "en": 1,
-      "gp": 2,
+      "gp": 3,
       "games": {
         "CHI@STL": 2,
         "BUF@VAN": 2,
@@ -89,7 +87,7 @@
       "a2": 0,
       "pp": 0,
       "en": 0,
-      "gp": 4,
+      "gp": 5,
       "games": {
         "BUF@VAN": 2
       }
