@@ -3,9 +3,7 @@
   "period": 5,
   "games": 12,
   "goals": 80,
-  "notFinal": [
-    "UTA@LAK (CRIT)"
-  ],
+  "notFinal": [],
   "teams": {
     "5c6dwdhkmo319aqw": {
       "eligible": 12,
@@ -86,7 +84,7 @@
       "a2": 2,
       "pp": 1,
       "en": 0,
-      "gp": 10,
+      "gp": 11,
       "games": {
         "CBJ@NSH": 1,
         "NJD@PIT": 3,
@@ -103,7 +101,7 @@
       "a2": 2,
       "pp": 4,
       "en": 2,
-      "gp": 7,
+      "gp": 8,
       "games": {
         "DET@BOS": 3,
         "NJD@PIT": 2,
