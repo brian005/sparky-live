@@ -1,0 +1,235 @@
+{
+  "postedAt": "2026-12-06T18:19:22",
+  "period": 6,
+  "lock": "2026-12-07T11:00:00",
+  "minStreak": 2,
+  "players": [
+    {
+      "id": "03924",
+      "name": "Jack Eichel",
+      "team": "5c6dwdhkmo319aqw",
+      "streak": 2
+    },
+    {
+      "id": "03e1m",
+      "name": "Brayden Point",
+      "team": "5c6dwdhkmo319aqw",
+      "streak": 2
+    },
+    {
+      "id": "05ran",
+      "name": "Matt Coronato",
+      "team": "5c6dwdhkmo319aqw",
+      "streak": 3
+    },
+    {
+      "id": "038vb",
+      "name": "Travis Konecny",
+      "team": "5c6dwdhkmo319aqw",
+      "streak": 5
+    },
+    {
+      "id": "05gd8",
+      "name": "Mason McTavish",
+      "team": "5c6dwdhkmo319aqw",
+      "streak": 3
+    },
+    {
+      "id": "02uws",
+      "name": "Mathew Barzal",
+      "team": "5c6dwdhkmo319aqw",
+      "streak": 6
+    },
+    {
+      "id": "06ag2",
+      "name": "James Hagens",
+      "team": "djdo03kcmo319aqw",
+      "streak": 2
+    },
+    {
+      "id": "06maz",
+      "name": "Ilya Protas",
+      "team": "djdo03kcmo319aqw",
+      "streak": 6
+    },
+    {
+      "id": "05ymq",
+      "name": "Matthew Poitras",
+      "team": "djdo03kcmo319aqw",
+      "streak": 4
+    },
+    {
+      "id": "06axz",
+      "name": "Bradly Nadeau",
+      "team": "djdo03kcmo319aqw",
+      "streak": 5
+    },
+    {
+      "id": "0045k",
+      "name": "Evgeni Malkin",
+      "team": "mo75fhhjmo319aqw",
+      "streak": 4
+    },
+    {
+      "id": "06h8h",
+      "name": "Trevor Connelly",
+      "team": "mo75fhhjmo319aqw",
+      "streak": 4
+    },
+    {
+      "id": "05r1c",
+      "name": "Juraj Slafkovský",
+      "team": "mo75fhhjmo319aqw",
+      "streak": 5
+    },
+    {
+      "id": "01c12",
+      "name": "John Tavares",
+      "team": "mo75fhhjmo319aqw",
+      "streak": 5
+    },
+    {
+      "id": "03bfj",
+      "name": "Artemi Panarin",
+      "team": "smc5vz9tmo319aqw",
+      "streak": 6
+    },
+    {
+      "id": "02un5",
+      "name": "Sam Reinhart",
+      "team": "smc5vz9tmo319aqw",
+      "streak": 6
+    },
+    {
+      "id": "03as9",
+      "name": "Dylan Strome",
+      "team": "smc5vz9tmo319aqw",
+      "streak": 2
+    },
+    {
+      "id": "00454",
+      "name": "Sidney Crosby",
+      "team": "smc5vz9tmo319aqw",
+      "streak": 5
+    },
+    {
+      "id": "066sp",
+      "name": "Aydar Suniev",
+      "team": "smc5vz9tmo319aqw",
+      "streak": 4
+    },
+    {
+      "id": "03rik",
+      "name": "Troy Terry",
+      "team": "smc5vz9tmo319aqw",
+      "streak": 6
+    },
+    {
+      "id": "06axb",
+      "name": "Nick Lardis",
+      "team": "smc5vz9tmo319aqw",
+      "streak": 5
+    },
+    {
+      "id": "05y3a",
+      "name": "Leo Carlsson",
+      "team": "lo1c2zefmo319aqw",
+      "streak": 6
+    },
+    {
+      "id": "04o0h",
+      "name": "Dylan Guenther",
+      "team": "lo1c2zefmo319aqw",
+      "streak": 2
+    },
+    {
+      "id": "04y8g",
+      "name": "Trevor Zegras",
+      "team": "lo1c2zefmo319aqw",
+      "streak": 2
+    },
+    {
+      "id": "04lo0",
+      "name": "Quinton Byfield",
+      "team": "lo1c2zefmo319aqw",
+      "streak": 4
+    },
+    {
+      "id": "02un7",
+      "name": "Aleksander Barkov",
+      "team": "lo1c2zefmo319aqw",
+      "streak": 5
+    },
+    {
+      "id": "04alw",
+      "name": "Cale Makar",
+      "team": "lo1c2zefmo319aqw",
+      "streak": 2
+    },
+    {
+      "id": "066on",
+      "name": "Michael Brandsegg-Nygård",
+      "team": "h13alq00mo319aqw",
+      "streak": 2
+    },
+    {
+      "id": "05tpa",
+      "name": "Ville Koivunen",
+      "team": "h13alq00mo319aqw",
+      "streak": 6
+    },
+    {
+      "id": "06loc",
+      "name": "Egor Surin",
+      "team": "h13alq00mo319aqw",
+      "streak": 6
+    }
+  ],
+  "leftOutInjured": [
+    {
+      "id": "048x9",
+      "name": "Elias Pettersson",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "04zo0",
+      "name": "Pavel Dorofeyev",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "06axe",
+      "name": "Gabe Perreault",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "06hcr",
+      "name": "Igor Chernyshov",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "01ztp",
+      "name": "Zach Hyman",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "042w4",
+      "name": "Adam Fox",
+      "status": "Day-To-Day"
+    },
+    {
+      "id": "02f9l",
+      "name": "Nathan MacKinnon",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "05r1l",
+      "name": "William Eklund",
+      "status": "Injured Reserve"
+    },
+    {
+      "id": "04y4m",
+      "name": "Connor Bedard",
+      "status": "Injured Reserve"
+    }
+  ]
+}
