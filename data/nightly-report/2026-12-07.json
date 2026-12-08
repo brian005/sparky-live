@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-07",
+  "period": 6,
+  "games": 4,
+  "goals": 23,
+  "notFinal": [],
+  "teams": {
+    "5c6dwdhkmo319aqw": {
+      "eligible": 0,
+      "scored": 0,
+      "g": 0,
+      "a": 0,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "gp": 0,
+      "games": {}
+    },
+    "djdo03kcmo319aqw": {
+      "eligible": 5,
+      "scored": 4,
+      "g": 1,
+      "a": 3,
+      "a1": 3,
+      "a2": 0,
+      "pp": 2,
+      "en": 0,
+      "gp": 3,
+      "games": {
+        "CBJ@TBL": 2,
+        "WSH@VAN": 2
+      }
+    },
+    "mo75fhhjmo319aqw": {
+      "eligible": 1,
+      "scored": 1,
+      "g": 1,
+      "a": 0,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "gp": 4,
+      "games": {
+        "CBJ@TBL": 1
+      }
+    },
+    "smc5vz9tmo319aqw": {
+      "eligible": 7,
+      "scored": 5,
+      "g": 1,
+      "a": 4,
+      "a1": 1,
+      "a2": 3,
+      "pp": 3,
+      "en": 0,
+      "gp": 4,
+      "games": {
+        "CBJ@TBL": 1,
+        "NJD@NYR": 2,
+        "WSH@VAN": 2
+      }
+    },
+    "lo1c2zefmo319aqw": {
+      "eligible": 3,
+      "scored": 3,
+      "g": 0,
+      "a": 3,
+      "a1": 3,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "gp": 3,
+      "games": {
+        "COL@NYI": 1,
+        "NJD@NYR": 2
+      }
+    },
+    "h13alq00mo319aqw": {
+      "eligible": 8,
+      "scored": 8,
+      "g": 1,
+      "a": 7,
+      "a1": 4,
+      "a2": 3,
+      "pp": 0,
+      "en": 0,
+      "gp": 3,
+      "games": {
+        "NJD@NYR": 6,
+        "WSH@VAN": 2
+      }
+    }
+  },
+  "players": {
+    "04alw": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Cale Makar",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "COL@NYI"
+    },
+    "03ra7": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Zach Werenski",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "CBJ@TBL"
+    },
+    "05tur": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Matthew Knies",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "CBJ@TBL"
+    },
+    "05gda": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Kent Johnson",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "CBJ@TBL"
+    },
+    "031p0": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Jake Guentzel",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "CBJ@TBL"
+    },
+    "05gdo": {
+      "team": "h13alq00mo319aqw",
+      "name": "Luke Evangelista",
+      "pts": 6,
+      "g": 1,
+      "a1": 2,
+      "a2": 3,
+      "pp": 0,
+      "en": 0,
+      "game": "NJD@NYR"
+    },
+    "051um": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Arseny Gritsyuk",
+      "pts": 2,
+      "g": 0,
+      "a1": 2,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "NJD@NYR"
+    },
+    "04bdb": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Jack Hughes",
+      "pts": 2,
+      "g": 0,
+      "a1": 1,
+      "a2": 1,
+      "pp": 1,
+      "en": 0,
+      "game": "NJD@NYR"
+    },
+    "0644f": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Ryan Leonard",
+      "pts": 2,
+      "g": 1,
+      "a1": 0,
+      "a2": 1,
+      "pp": 2,
+      "en": 0,
+      "game": "WSH@VAN"
+    },
+    "06fzv": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Cole Hutson",
+      "pts": 2,
+      "g": 1,
+      "a1": 1,
+      "a2": 0,
+      "pp": 2,
+      "en": 0,
+      "game": "WSH@VAN"
+    },
+    "04o0g": {
+      "team": "h13alq00mo319aqw",
+      "name": "Marco Rossi",
+      "pts": 2,
+      "g": 0,
+      "a1": 2,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "WSH@VAN"
+    }
+  },
+  "bench": {
+    "042w4": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Adam Fox",
+      "status": "RESERVE",
+      "pts": 1
+    },
+    "06maz": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Ilya Protas",
+      "status": "RESERVE",
+      "pts": 1
+    },
+    "05ym6": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Liam Ohgren",
+      "status": "MINORS",
+      "pts": 1
+    }
+  }
+}
