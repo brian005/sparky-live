@@ -2,10 +2,8 @@
   "date": "2026-12-08",
   "period": 6,
   "games": 10,
-  "goals": 78,
-  "notFinal": [
-    "SEA@SJS (CRIT)"
-  ],
+  "goals": 79,
+  "notFinal": [],
   "teams": {
     "5c6dwdhkmo319aqw": {
       "eligible": 12,
@@ -26,40 +24,40 @@
       }
     },
     "djdo03kcmo319aqw": {
-      "eligible": 13,
-      "scored": 10,
-      "g": 5,
+      "eligible": 14,
+      "scored": 11,
+      "g": 6,
       "a": 5,
       "a1": 4,
       "a2": 1,
       "pp": 3,
       "en": 0,
-      "gp": 6,
+      "gp": 10,
       "games": {
         "VGK@MTL": 1,
         "BOS@FLA": 1,
         "NYR@CAR": 1,
         "COL@STL": 2,
         "NSH@CGY": 2,
-        "SEA@SJS": 3
+        "SEA@SJS": 4
       }
     },
     "mo75fhhjmo319aqw": {
-      "eligible": 23,
-      "scored": 13,
+      "eligible": 24,
+      "scored": 14,
       "g": 6,
-      "a": 7,
-      "a1": 4,
+      "a": 8,
+      "a1": 5,
       "a2": 3,
       "pp": 7,
       "en": 0,
-      "gp": 7,
+      "gp": 8,
       "games": {
         "VGK@MTL": 3,
         "BOS@FLA": 4,
         "NYR@CAR": 3,
         "COL@STL": 1,
-        "SEA@SJS": 2
+        "SEA@SJS": 3
       }
     },
     "smc5vz9tmo319aqw": {
@@ -103,7 +101,7 @@
       "a2": 3,
       "pp": 2,
       "en": 0,
-      "gp": 7,
+      "gp": 8,
       "games": {
         "ANA@OTT": 2,
         "PHI@WPG": 1,
@@ -445,9 +443,9 @@
     "05w9c": {
       "team": "mo75fhhjmo319aqw",
       "name": "Macklin Celebrini",
-      "pts": 2,
+      "pts": 3,
       "g": 0,
-      "a1": 1,
+      "a1": 2,
       "a2": 1,
       "pp": 1,
       "en": 0,
@@ -467,8 +465,8 @@
     "0644b": {
       "team": "djdo03kcmo319aqw",
       "name": "Will Smith",
-      "pts": 1,
-      "g": 0,
+      "pts": 2,
+      "g": 1,
       "a1": 1,
       "a2": 0,
       "pp": 0,
