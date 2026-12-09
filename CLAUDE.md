@@ -28,6 +28,7 @@ secrets/variables. Committed reports in `data/` are visible to anyone.
 | `lines.yml` - Daily Faceoff lines for Sparky Lens | `src/df-lines.js` | every 2 h at :17 | - (commits `data/lines/latest.json`) |
 | `game-night.yml` | `src/index.js` | recap | - |
 | `backfill.yml`, `test-post.yml` | manual only | - | - |
+| `bench-backfill.yml` - Bench nights backfill | `src/bench-nights-backfill.js` | manual only (one-time; `-f season=2026-27` tops up this season) | - (commits `data/nhl-goals/`, `data/bench-nights/`) |
 
 The Saved by the Bell persona bots post to **#sparkybots**, not #sparky.
 
@@ -189,7 +190,29 @@ Dispatch (from Brian's PowerShell):
   and F2's period points, and swaps any NHL id that isn't that season's skater of that name and position).
   The goals / primary / PP / EN / one-game stats stay off until every season's player-nights file exists.
 - This season: `data/nightly-report/*.json` now keep each Active scorer's g/a1/a2/pp/en/game and each team's
-  points per NHL game (`teams[id].games`).
+  points per NHL game (`teams[id].games`). Since 2026-12-08 each `bench` row (a rostered player who scored outside
+  the Active lineup) carries the game he played in too.
+- **Bench history (Brian, 2026-11-26).** He asked what it would take to know what each franchise left on its bench
+  before this season, with one condition: "provided our actions don't fuck with the actual historical points of the
+  AR pool". So the bench lives in files of its own, and the Active history (`data/daily-*`, `data/player-nights`,
+  `data/active-stints.json`, `data/historical.json`, this season's nightly files) is only ever read by it:
+  - `data/reserve-stints.json`: who sat on whose Reserve in every period, 2013-14..2025-26 (8,101 stints, 551
+    players; the 9,866 Minors stints are in it too, unused), exported once from the local F2 copy's
+    `player_period_pts` (Fantrax's rosters-by-period view; `engine/sparky.db` in the copy in Brian's Downloads/F2).
+    Those rows carry no points and no games: Fantrax only ever scored Active players, so there is no answer key
+    for a bench. No player is on two franchises in the same period (0 of 33,450 rows). The league had 4 franchises
+    in 2013-14, 5 until 2016-17 and 6 since.
+  - `data/nhl-goals/YYYY-YY.json`: the NHL's goal log for every night in the daily files (scorer, assists, power
+    play, empty net, game), kept in the repo so the next idea needs no new sweep. The NHL's API can't be reached
+    from Claude's sandbox: a sweep has to run on the Actions runner.
+  - `data/bench-nights/YYYY-YY.json`: what each franchise's Reserve scored each night (per player: g, a1, a2, pp,
+    en, game), built by `src/bench-nights-backfill.js` (workflow `bench-backfill.yml`, manual). This season's file
+    is built from the nightly files' own Reserve rows (ids from `data/nhl-ids.json`) and is keyed by F2 team id,
+    not franchise code; it only matters for the nights before the nightly report wrote the game itself.
+  - The check, in place of an answer key: the same goal log credited to the ACTIVE stints must give every
+    franchise-night the points `data/player-nights` has (`check.active` in each bench file). The script refuses to
+    write anywhere but its two folders.
+  - Minors and IR are not the bench (as in Zack's bench streaks): Reserve only.
 - Screech posts as cards (message attachments; `src/chat.js` sends `attachments`): a header line, then one card a
   record. Colour by level (gold pool, orange pool Period N, green own, blue own Period N, red DOMINATION, purple the
   whole pool), the franchise (the card's top line; its logo only with `CARD_LOGOS=1`, see below), a one-line title ("⭐ P3 FRANCHISE RECORD", "🤝 TIED
@@ -280,6 +303,18 @@ Dispatch (from Brian's PowerShell):
 
 ## Change log
 
+- **2026-11-26** - Bench history, round one: the data (see "Bench history" under Night records; built this day,
+  pushed 2026-12-08, so the first night with a game on its bench rows is Dec 8). Brian asked what
+  negative awards exist (period lows only) and whether bench points are tracked (no), then: "let's build it".
+  `data/reserve-stints.json` exported from the F2 copy; `src/bench-nights-backfill.js` and its manual workflow
+  (shipped from `incoming/`) read the NHL's scores for every night since 2013-14 on the runner, keep the goal log
+  (`data/nhl-goals/`) and build `data/bench-nights/`; the nightly report writes the game on each bench row (nothing
+  else changes: the old and new tally agree on all 57 nights of this season). Tried on 2025-26 with score files
+  rebuilt from the F2 copy's box scores: 1,889 bench points, the same as a direct count, 0 of 1,038 Active
+  franchise-nights off `player-nights`, an id filled and one swapped by name, a goal log with two goals removed
+  caught by the check; and on this season with made-up score files (425 of 425 benched scorers reproduced). Last
+  season's bench book, for scale: 11 in a night (BEW Oct 28, MPP Apr 2), 39 for the league, 4 by one benched man,
+  6 from one NHL game. The bench records themselves (Screech) come once the real sweep is in.
 - **2026-11-24 (later)** - The manual dry run's new error named the cause: "A captcha challenge is showing".
   Fantrax now challenges the runner's sign-in. Added the saved-session sign-in (`FANTRAX_COOKIES`, made by
   `src/fantrax-cookie.js`; see "Fantrax sign-in" under the janitor) with the password as the fallback.

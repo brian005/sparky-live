@@ -6,7 +6,9 @@
 // a2, pp, en, game } }), which records.js uses for player records, milestones and the night records, and each
 // franchise's Active points per NHL game (teams[id].games: { "AWY@HOM": pts }, for "most points from one
 // game"); and every non-Active rostered player who scored
-// (bench), which the projection report (Lisa's Sunday F2 stats department post) uses for the optimal lineup.
+// (bench: { fantraxId: { team, name, status, pts, game } }), which the projection report (Lisa's Sunday F2 stats
+// department post) uses for the optimal lineup and the bench records use for what a franchise left on its Reserve
+// (the game since 2026-12-08; src/bench-nights-backfill.js supplies it for the earlier nights).
 //
 //   TR         points by EVERY rostered player (Active + Reserve + Minors; prospects sit in Minors)
 //   AR         points by Active players (what actually counts)
@@ -189,7 +191,9 @@ const blank = () => ({ eligible: 0, scored: 0, g: 0, a: 0, a1: 0, a2: 0, pp: 0, 
 
 // players: { fantraxId: { team, name, pts, g, a1, a2, pp, en, game } } for every Active player who scored tonight
 // (used by records.js for franchise scoring leaders, drafted-player milestones and night records); bench: the same for rostered players who
-// scored outside the Active lineup (with their status), for the projection report's optimal lineup
+// scored outside the Active lineup (with their status and the game they played in), for the projection report's
+// optimal lineup and the bench records. A bench point never touches the Active numbers: it's counted in eligible,
+// noted on the bench row, and the tally moves on.
 function tally(goals, own, teams, players = {}, bench = {}) {
   const out = Object.fromEntries(teams.map((t) => [t.id, blank()]));
   const credit = (nhlId, kind, goal) => {
@@ -198,7 +202,7 @@ function tally(goals, own, teams, players = {}, bench = {}) {
     const t = out[o.team];
     t.eligible += 1;
     if (o.status !== "ACTIVE") {
-      const b = (bench[o.fantraxId] = bench[o.fantraxId] || { team: o.team, name: o.name, status: o.status, pts: 0 });
+      const b = (bench[o.fantraxId] = bench[o.fantraxId] || { team: o.team, name: o.name, status: o.status, pts: 0, game: goal.game });
       b.pts += 1;
       return;
     }
