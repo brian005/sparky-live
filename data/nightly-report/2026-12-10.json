@@ -1,0 +1,568 @@
+{
+  "date": "2026-12-10",
+  "period": 6,
+  "games": 11,
+  "goals": 68,
+  "notFinal": [],
+  "teams": {
+    "5c6dwdhkmo319aqw": {
+      "eligible": 17,
+      "scored": 13,
+      "g": 5,
+      "a": 8,
+      "a1": 5,
+      "a2": 3,
+      "pp": 7,
+      "en": 0,
+      "gp": 10,
+      "games": {
+        "EDM@BUF": 3,
+        "ANA@MTL": 2,
+        "BOS@TBL": 5,
+        "MIN@CBJ": 2,
+        "STL@UTA": 1
+      }
+    },
+    "djdo03kcmo319aqw": {
+      "eligible": 5,
+      "scored": 3,
+      "g": 2,
+      "a": 1,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "gp": 10,
+      "games": {
+        "EDM@BUF": 1,
+        "WSH@SEA": 2
+      }
+    },
+    "mo75fhhjmo319aqw": {
+      "eligible": 11,
+      "scored": 5,
+      "g": 1,
+      "a": 4,
+      "a1": 2,
+      "a2": 2,
+      "pp": 3,
+      "en": 0,
+      "gp": 8,
+      "games": {
+        "EDM@BUF": 1,
+        "ANA@MTL": 2,
+        "MIN@CBJ": 2
+      }
+    },
+    "smc5vz9tmo319aqw": {
+      "eligible": 8,
+      "scored": 7,
+      "g": 4,
+      "a": 3,
+      "a1": 0,
+      "a2": 3,
+      "pp": 2,
+      "en": 0,
+      "gp": 8,
+      "games": {
+        "EDM@BUF": 4,
+        "ANA@MTL": 1,
+        "CHI@WPG": 1,
+        "WSH@SEA": 1
+      }
+    },
+    "lo1c2zefmo319aqw": {
+      "eligible": 20,
+      "scored": 16,
+      "g": 10,
+      "a": 6,
+      "a1": 4,
+      "a2": 2,
+      "pp": 2,
+      "en": 2,
+      "gp": 10,
+      "games": {
+        "ANA@MTL": 3,
+        "PIT@FLA": 2,
+        "CHI@WPG": 4,
+        "STL@UTA": 4,
+        "NSH@VAN": 3
+      }
+    },
+    "h13alq00mo319aqw": {
+      "eligible": 9,
+      "scored": 8,
+      "g": 1,
+      "a": 7,
+      "a1": 4,
+      "a2": 3,
+      "pp": 3,
+      "en": 0,
+      "gp": 11,
+      "games": {
+        "BOS@TBL": 2,
+        "CHI@WPG": 1,
+        "STL@UTA": 1,
+        "NSH@VAN": 3,
+        "WSH@SEA": 1
+      }
+    }
+  },
+  "players": {
+    "02un4": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Connor McDavid",
+      "pts": 3,
+      "g": 2,
+      "a1": 0,
+      "a2": 1,
+      "pp": 2,
+      "en": 0,
+      "game": "EDM@BUF"
+    },
+    "02yjl": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Leon Draisaitl",
+      "pts": 2,
+      "g": 1,
+      "a1": 1,
+      "a2": 0,
+      "pp": 2,
+      "en": 0,
+      "game": "EDM@BUF"
+    },
+    "04lc0": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Evan Bouchard",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 1,
+      "en": 0,
+      "game": "EDM@BUF"
+    },
+    "02422": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Ryan Nugent-Hopkins",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 1,
+      "en": 0,
+      "game": "EDM@BUF"
+    },
+    "042t5": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Tage Thompson",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "EDM@BUF"
+    },
+    "05ylt": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Zach Benson",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "EDM@BUF"
+    },
+    "06hcw": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Beckett Sennecke",
+      "pts": 3,
+      "g": 2,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "ANA@MTL"
+    },
+    "05wwg": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Lane Hutson",
+      "pts": 2,
+      "g": 0,
+      "a1": 1,
+      "a2": 1,
+      "pp": 1,
+      "en": 0,
+      "game": "ANA@MTL"
+    },
+    "048xc": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Nick Suzuki",
+      "pts": 2,
+      "g": 0,
+      "a1": 1,
+      "a2": 1,
+      "pp": 2,
+      "en": 0,
+      "game": "ANA@MTL"
+    },
+    "05rjd": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Cutter Gauthier",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "ANA@MTL"
+    },
+    "05yn2": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Fraser Minten",
+      "pts": 2,
+      "g": 1,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "BOS@TBL"
+    },
+    "04zj5": {
+      "team": "h13alq00mo319aqw",
+      "name": "JJ Peterka",
+      "pts": 2,
+      "g": 1,
+      "a1": 0,
+      "a2": 1,
+      "pp": 1,
+      "en": 0,
+      "game": "BOS@TBL"
+    },
+    "04a9v": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Morgan Geekie",
+      "pts": 2,
+      "g": 1,
+      "a1": 1,
+      "a2": 0,
+      "pp": 1,
+      "en": 0,
+      "game": "BOS@TBL"
+    },
+    "03l0t": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Pavel Zacha",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "BOS@TBL"
+    },
+    "02un7": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Aleksander Barkov",
+      "pts": 2,
+      "g": 1,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 1,
+      "game": "PIT@FLA"
+    },
+    "03ra7": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Zach Werenski",
+      "pts": 2,
+      "g": 1,
+      "a1": 0,
+      "a2": 1,
+      "pp": 1,
+      "en": 0,
+      "game": "MIN@CBJ"
+    },
+    "03rh3": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Kirill Kaprizov",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "MIN@CBJ"
+    },
+    "04xec": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Matt Boldy",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "MIN@CBJ"
+    },
+    "03kra": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Kyle Connor",
+      "pts": 3,
+      "g": 2,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "CHI@WPG"
+    },
+    "04uql": {
+      "team": "h13alq00mo319aqw",
+      "name": "Cole Perfetti",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "CHI@WPG"
+    },
+    "06bdr": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Roman Kantserov",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "CHI@WPG"
+    },
+    "02azb": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Mark Scheifele",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "CHI@WPG"
+    },
+    "04o0h": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Dylan Guenther",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "STL@UTA"
+    },
+    "05ui2": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Logan Cooley",
+      "pts": 3,
+      "g": 1,
+      "a1": 2,
+      "a2": 0,
+      "pp": 1,
+      "en": 1,
+      "game": "STL@UTA"
+    },
+    "02unz": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Nick Schmaltz",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 1,
+      "en": 0,
+      "game": "STL@UTA"
+    },
+    "03mn8": {
+      "team": "h13alq00mo319aqw",
+      "name": "Clayton Keller",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 1,
+      "en": 0,
+      "game": "STL@UTA"
+    },
+    "01f6d": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Ryan O'Reilly",
+      "pts": 3,
+      "g": 2,
+      "a1": 0,
+      "a2": 1,
+      "pp": 1,
+      "en": 0,
+      "game": "NSH@VAN"
+    },
+    "04zp9": {
+      "team": "h13alq00mo319aqw",
+      "name": "Mavrik Bourque",
+      "pts": 3,
+      "g": 0,
+      "a1": 2,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "NSH@VAN"
+    },
+    "06fzv": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Cole Hutson",
+      "pts": 2,
+      "g": 2,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "WSH@SEA"
+    },
+    "0644f": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Ryan Leonard",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "WSH@SEA"
+    },
+    "04mto": {
+      "team": "h13alq00mo319aqw",
+      "name": "Kaapo Kakko",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 1,
+      "en": 0,
+      "game": "WSH@SEA"
+    }
+  },
+  "bench": {
+    "03duf": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Dylan Larkin",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "ANA@MTL"
+    },
+    "05r1c": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Juraj Slafkovský",
+      "status": "RESERVE",
+      "pts": 2,
+      "game": "ANA@MTL"
+    },
+    "01zvf": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Mark Stone",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "VGK@OTT"
+    },
+    "04f2d": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Drake Batherson",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "VGK@OTT"
+    },
+    "05ymq": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Matthew Poitras",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "BOS@TBL"
+    },
+    "06hco": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Zayne Parekh",
+      "status": "MINORS",
+      "pts": 1,
+      "game": "CGY@NYI"
+    },
+    "04lcf": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Joel Farabee",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "CGY@NYI"
+    },
+    "05ran": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Matt Coronato",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "CGY@NYI"
+    },
+    "06pyw": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Victor Eklund",
+      "status": "MINORS",
+      "pts": 1,
+      "game": "CGY@NYI"
+    },
+    "02uws": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Mathew Barzal",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "CGY@NYI"
+    },
+    "0579x": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Adam Fantilli",
+      "status": "RESERVE",
+      "pts": 2,
+      "game": "MIN@CBJ"
+    },
+    "03rae": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Joel Eriksson Ek",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "MIN@CBJ"
+    },
+    "06lok": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Viggo Björck",
+      "status": "MINORS",
+      "pts": 1,
+      "game": "CHI@WPG"
+    },
+    "06jhd": {
+      "team": "h13alq00mo319aqw",
+      "name": "Anton Frondell",
+      "status": "MINORS",
+      "pts": 1,
+      "game": "CHI@WPG"
+    },
+    "03as9": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Dylan Strome",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "WSH@SEA"
+    },
+    "05yn1": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Jagger Firkus",
+      "status": "MINORS",
+      "pts": 1,
+      "game": "WSH@SEA"
+    }
+  }
+}
