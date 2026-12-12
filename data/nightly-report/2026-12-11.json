@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-11",
+  "period": 6,
+  "games": 4,
+  "goals": 23,
+  "notFinal": [
+    "LAK@SJS (LIVE)"
+  ],
+  "teams": {
+    "5c6dwdhkmo319aqw": {
+      "eligible": 4,
+      "scored": 3,
+      "g": 1,
+      "a": 2,
+      "a1": 2,
+      "a2": 0,
+      "pp": 1,
+      "en": 0,
+      "gp": 3,
+      "games": {
+        "NYR@DET": 1,
+        "NYI@CAR": 2
+      }
+    },
+    "djdo03kcmo319aqw": {
+      "eligible": 8,
+      "scored": 7,
+      "g": 3,
+      "a": 4,
+      "a1": 1,
+      "a2": 3,
+      "pp": 2,
+      "en": 0,
+      "gp": 3,
+      "games": {
+        "NYR@DET": 3,
+        "NYI@CAR": 1,
+        "LAK@SJS": 3
+      }
+    },
+    "mo75fhhjmo319aqw": {
+      "eligible": 4,
+      "scored": 4,
+      "g": 1,
+      "a": 3,
+      "a1": 3,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "gp": 2,
+      "games": {
+        "NYI@CAR": 2,
+        "LAK@SJS": 2
+      }
+    },
+    "smc5vz9tmo319aqw": {
+      "eligible": 6,
+      "scored": 2,
+      "g": 0,
+      "a": 2,
+      "a1": 1,
+      "a2": 1,
+      "pp": 2,
+      "en": 0,
+      "gp": 2,
+      "games": {
+        "NYR@DET": 2
+      }
+    },
+    "lo1c2zefmo319aqw": {
+      "eligible": 0,
+      "scored": 0,
+      "g": 0,
+      "a": 0,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "gp": 0,
+      "games": {}
+    },
+    "h13alq00mo319aqw": {
+      "eligible": 0,
+      "scored": 0,
+      "g": 0,
+      "a": 0,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "gp": 0,
+      "games": {}
+    }
+  },
+  "players": {
+    "04amg": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Alexis Lafrenière",
+      "pts": 2,
+      "g": 0,
+      "a1": 1,
+      "a2": 1,
+      "pp": 2,
+      "en": 0,
+      "game": "NYR@DET"
+    },
+    "04ymt": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Lucas Raymond",
+      "pts": 3,
+      "g": 1,
+      "a1": 0,
+      "a2": 2,
+      "pp": 1,
+      "en": 0,
+      "game": "NYR@DET"
+    },
+    "06cl1": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Emmitt Finnie",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 1,
+      "en": 0,
+      "game": "NYR@DET"
+    },
+    "05tv0": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Jackson Blake",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 1,
+      "en": 0,
+      "game": "NYI@CAR"
+    },
+    "05gvq": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Seth Jarvis",
+      "pts": 2,
+      "g": 1,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "NYI@CAR"
+    },
+    "03rmx": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Sebastian Aho",
+      "pts": 2,
+      "g": 1,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "NYI@CAR"
+    },
+    "05w9c": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Macklin Celebrini",
+      "pts": 2,
+      "g": 0,
+      "a1": 2,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "LAK@SJS"
+    },
+    "0644b": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Will Smith",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "LAK@SJS"
+    },
+    "06psl": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Ivar Stenberg",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "LAK@SJS"
+    },
+    "061im": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Michael Misa",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "LAK@SJS"
+    }
+  },
+  "bench": {
+    "042w4": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Adam Fox",
+      "status": "RESERVE",
+      "pts": 2,
+      "game": "NYR@DET"
+    },
+    "03v70": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Alex DeBrincat",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "NYR@DET"
+    },
+    "048vf": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Andrei Svechnikov",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "NYI@CAR"
+    },
+    "03bfj": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Artemi Panarin",
+      "status": "RESERVE",
+      "pts": 2,
+      "game": "LAK@SJS"
+    }
+  }
+}
