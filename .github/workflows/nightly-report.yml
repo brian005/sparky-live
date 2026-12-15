@@ -4,6 +4,13 @@ name: Nightly report (eligible vs scored, A1/A2, PP/EN)
 # tallied per franchise against the F2 roster for that night's scoring period, posted by Lisa Turtle.
 # Each night's numbers are committed to data/nightly-report/ (that's where season-to-date comes from),
 # and data/nhl-ids.json caches each player's NHL id so only new players are looked up.
+#
+# Lisa's off switch (2026-12-14): the repo variable LISA. While it says "off", this job still tallies the night
+# and commits it, and nothing is posted, by the schedule or by a manual run. Turn her off there, never by
+# disabling this workflow: the tally is what Screech's records and the Sunday numbers read, records.yml starts
+# when this workflow finishes, and Heartbeats wants a green run every day.
+#   off:  gh variable set LISA --body off --repo brian005/sparky-live
+#   on:   gh variable set LISA --body on --repo brian005/sparky-live
 
 on:
   schedule:
@@ -44,11 +51,20 @@ jobs:
       - name: Build args
         id: args
         shell: bash
+        env:
+          LISA: ${{ vars.LISA }}
         run: |
           A=""
           [ -n "${{ github.event.inputs.date }}" ] && A="$A --date ${{ github.event.inputs.date }}"
           [ "${{ github.event.inputs.backfill }}" = "true" ] && A="$A --backfill"
           [ "${{ github.event.inputs.slack }}" = "false" ] && A="$A --no-slack"
+          # Lisa's off switch (see the top of this file): LISA=off and the night is tallied without a post
+          case "$(printf '%s' "$LISA" | tr -d '[:space:]' | tr '[:upper:]' '[:lower:]')" in
+            off|false|no|0)
+              case " $A " in *" --no-slack "*) ;; *) A="$A --no-slack" ;; esac
+              echo "::notice title=Lisa Turtle is off::Repo variable LISA is off: the night is tallied and committed, nothing is posted. Back on: gh variable set LISA --body on --repo $GITHUB_REPOSITORY"
+              ;;
+          esac
           echo "args=$A" >> "$GITHUB_OUTPUT"
 
       # no npm install needed: the script uses only Node built-ins

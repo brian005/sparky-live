@@ -6,6 +6,13 @@ name: Sunday report (Lisa Turtle, actual vs projected vs optimal)
 # Periods run Monday to the second Sunday, so this is the "mid-period" report on a period's first Sunday
 # and the "last day of period" report on its second. It's the only place this report appears.
 # Reads last night's nightly report file, so it runs after the 09:00 nightly report.
+#
+# Lisa's off switch (2026-12-14): the repo variable LISA, the same one the nightly report reads. While it says
+# "off", this job still works the report out and prints it in the run's log, and nothing is posted, by the
+# schedule or by a manual run; only a test post (channel = brian-test) still goes out. The run stays green,
+# which is what Heartbeats goes by, so turn her off there and not by disabling this workflow.
+#   off:  gh variable set LISA --body off --repo brian005/sparky-live
+#   on:   gh variable set LISA --body on --repo brian005/sparky-live
 
 on:
   schedule:
@@ -46,10 +53,23 @@ jobs:
       - name: Build args
         id: args
         shell: bash
+        env:
+          LISA: ${{ vars.LISA }}
+          CHANNEL: ${{ github.event.inputs.channel }}
         run: |
           A=""
           [ -n "${{ github.event.inputs.date }}" ] && A="$A --date ${{ github.event.inputs.date }}"
           [ "${{ github.event.inputs.slack }}" = "false" ] && A="$A --no-slack"
+          # Lisa's off switch (see the top of this file): LISA=off and the report is worked out without a post;
+          # a test post to #brian-test still goes out
+          case "$(printf '%s' "$LISA" | tr -d '[:space:]' | tr '[:upper:]' '[:lower:]')" in
+            off|false|no|0)
+              if [ "$CHANNEL" != "brian-test" ]; then
+                case " $A " in *" --no-slack "*) ;; *) A="$A --no-slack" ;; esac
+                echo "::notice title=Lisa Turtle is off::Repo variable LISA is off: the report is in this run's log, nothing is posted. Back on: gh variable set LISA --body on --repo $GITHUB_REPOSITORY"
+              fi
+              ;;
+          esac
           echo "args=$A" >> "$GITHUB_OUTPUT"
 
       # no npm install needed: the script uses only Node built-ins

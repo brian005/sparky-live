@@ -21,8 +21,8 @@ secrets/variables. Committed reports in `data/` are visible to anyone.
 |---|---|---|---|
 | `f1-replicate.yml` - Fantrax janitor | `src/f1-replicate.js` | 23:00 PDT / 22:00 PST nightly, plus Mondays 14:00 PDT / 13:00 PST (pre-lock) | Belding (#sparkybots) |
 | `records.yml` - Records | `src/records.js` (+ `src/night-records.js`, `src/record-pics.js`; first run also `src/player-nights-backfill.js`) | 22:30 / 23:30 PDT | Screech |
-| `nightly-report.yml` | `src/nightly-report.js` | 09:00 PDT | Lisa Turtle |
-| `sunday-report.yml` | `src/projection-report.js` | Sundays 09:30 PDT | Lisa Turtle ("F2 stats department") |
+| `nightly-report.yml` | `src/nightly-report.js` | 09:00 PDT | Lisa Turtle (off since 2026-12-14: repo variable `LISA`; the tally still runs) |
+| `sunday-report.yml` | `src/projection-report.js` | Sundays 09:30 PDT | Lisa Turtle ("F2 stats department"; off since 2026-12-14: `LISA`) |
 | `bench-streaks.yml` | `src/bench-streaks.js` | 18:05, night before lock | Zack Morris |
 | `scorigami.yml` | `src/scorigami.js` | 08:00 PDT | - |
 | `lines.yml` - Daily Faceoff lines for Sparky Lens | `src/df-lines.js` | every 2 h at :17 | - (commits `data/lines/latest.json`) |
@@ -30,7 +30,8 @@ secrets/variables. Committed reports in `data/` are visible to anyone.
 | `backfill.yml`, `test-post.yml` | manual only | - | - |
 | `bench-backfill.yml` - Bench nights backfill | `src/bench-nights-backfill.js` | manual only (one-time; `-f season=2026-27` tops up this season) | - (commits `data/nhl-goals/`, `data/bench-nights/`) |
 
-The Saved by the Bell persona bots post to **#sparkybots**, not #sparky.
+The Saved by the Bell persona bots post to **#sparkybots**, not #sparky. A bot that's been switched off is still
+in this table: see "Turning a bot off and on".
 
 ## Chat (Sparky chat on sparkypool.ca, formerly Slack)
 
@@ -51,6 +52,35 @@ The Saved by the Bell persona bots post to **#sparkybots**, not #sparky.
   (Game Night), `test-post.js`.
 - The webhook URL and the sparkybot API key work as passwords: Actions secrets only, never
   committed (this repo is public).
+
+## Turning a bot off and on (nothing gets removed)
+
+Brian, 2026-12-14: "Let's kill the Lisa Turtle bot for now", "Also let's kill the Zack Morris nightly update bot", "I
+would like to make these "re-uppable", so don't remove from code base. Just make inactive."
+
+- **Lisa Turtle: the repo variable `LISA`.** Switched off 2026-12-14 (`LISA=off`); where it stands now:
+  `gh variable list --repo brian005/sparky-live`. `nightly-report.yml` and `sunday-report.yml` read it in their
+  "Build args" step and add `--no-slack` while it says `off` (any case; `false`, `no` and `0` count too, anything
+  else is on). Only the post goes. The 09:00 run still tallies the night and commits `data/nightly-report/` and
+  `data/nhl-ids.json`, `records.yml` still starts when it finishes, and the Sunday run still works its report out
+  and prints it in the run's log. An off run carries a notice, "Lisa Turtle is off", with the line that turns her
+  back on.
+  - On: `gh variable set LISA --body on --repo brian005/sparky-live`. Off: the same with `--body off`. No push
+    either way; it takes effect at the next run.
+  - Off covers manual runs too, so a `-f backfill=true` can't post by accident. The one post that still goes out is
+    a Sunday test post: `gh workflow run sunday-report.yml --repo brian005/sparky-live -f channel=brian-test`.
+- **Zack Morris's nightly recap** (the "nightly update") isn't in this repo: it's sparky-lens's `recap.yml`. Nothing
+  else needs that job (Lens builds LAST NIGHT itself until its 7 AM prebuild has it) and Heartbeats doesn't watch
+  that repo, so it's turned off whole: `gh workflow disable recap.yml --repo brian005/sparky-lens`, back on with
+  `gh workflow enable recap.yml --repo brian005/sparky-lens`. Zack's bench-streaks post from this repo was not part
+  of the request and is still on.
+- **Why Lisa is a switch and not a disabled workflow.** The nightly report is also the night's tally: Screech's
+  records and the Sunday numbers read `data/nightly-report/`, and `records.yml` is triggered by that workflow
+  finishing. And Heartbeats (see Monitoring) goes by each job's last *successful* run, so a workflow that's
+  disabled, or whose job is skipped by a job-level `if`, goes WARN and then RED in Danny's brief. A bot that
+  Heartbeats watches is turned off inside its workflow, with the run still ending green.
+- Before giving another bot the same switch, read what its script does with `--no-slack`: for Lisa it only drops
+  the post, but Screech's `records.js --no-slack` doesn't save his state either.
 
 ## The janitor (f1-replicate) - read before touching it
 
@@ -131,6 +161,11 @@ Dispatch (from Brian's PowerShell):
   merges. Gate on issues authored by brian005 (repo is public). Needs an
   `ANTHROPIC_API_KEY` secret here. Revisit when Brian says the flow is ready.
 - The janitor is an immediate-page job only on the night after a lock.
+- How Heartbeats grades a job (its v1.1 code and the Monitors tab, read 2026-12-14): by the age of the job's last
+  *successful* run against its `max_gap_hours` (WARN past it, RED past 1.5x), and RED when the latest run failed. A
+  skipped run is not a success. This repo's rows: nightly-report 31 h, f1-replicate 31 h, bench-streaks 30 h,
+  sunday-report 170 h, and records 17 h, which only holds because Records runs after the morning tally as well as
+  at night. So a watched job can't simply be disabled: see "Turning a bot off and on".
 
 ## Conventions
 
@@ -303,6 +338,20 @@ Dispatch (from Brian's PowerShell):
 
 ## Change log
 
+- **2026-12-14** - Lisa Turtle switched off, and Zack's nightly recap in sparky-lens, with nothing removed (Brian:
+  "re-uppable ... Just make inactive"; see "Turning a bot off and on"). `nightly-report.yml` and `sunday-report.yml`
+  read the new repo variable `LISA` in "Build args" (shipped from `incoming/`); no script changed. Read first: what
+  each run feeds (the tally, the `workflow_run` trigger on Records) and how Heartbeats grades a job (its code and
+  the Monitors tab), which is why her runs stay green instead of the workflows being disabled. Checked here: both
+  "Build args" steps run the way GitHub runs them (bash -eo pipefail, expressions filled in) for every event and 17
+  values of `LISA`, against origin's step wherever the switch isn't off, and both scripts end to end on stand-ins
+  (F2, the NHL, the webhooks, Slack) with the args those steps gave: 1,300 of 1,300 checks; off, the night's file
+  is written and nothing is posted by either route; on, one post through Lisa's webhook. Not seen yet: a run on
+  GitHub (the first is the 09:00 run after the push).
+  Still parked from 2026-12-08: round two of the bench history (Screech's bench records, the backfill's paged
+  skater list) is built and checked but not pushed. `src/night-records.js`, `src/records.js` and
+  `src/bench-nights-backfill.js` sit modified in Brian's working tree: push blocks add files by path, pull with
+  `--rebase --autostash`, and never `git checkout -- .` there.
 - **2026-11-26** - Bench history, round one: the data (see "Bench history" under Night records; built this day,
   pushed 2026-12-08, so the first night with a game on its bench rows is Dec 8). Brian asked what
   negative awards exist (period lows only) and whether bench points are tracked (no), then: "let's build it".
