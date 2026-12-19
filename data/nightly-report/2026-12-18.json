@@ -2,13 +2,11 @@
   "date": "2026-12-18",
   "period": 6,
   "games": 8,
-  "goals": 51,
-  "notFinal": [
-    "NYI@VGK (CRIT)"
-  ],
+  "goals": 52,
+  "notFinal": [],
   "teams": {
     "5c6dwdhkmo319aqw": {
-      "eligible": 7,
+      "eligible": 8,
       "scored": 5,
       "g": 2,
       "a": 3,
@@ -47,7 +45,7 @@
       "a2": 2,
       "pp": 3,
       "en": 0,
-      "gp": 3,
+      "gp": 5,
       "games": {
         "MTL@BUF": 1,
         "CAR@COL": 3,
@@ -459,6 +457,13 @@
     "06h8h": {
       "team": "mo75fhhjmo319aqw",
       "name": "Trevor Connelly",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "NYI@VGK"
+    },
+    "02uws": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Mathew Barzal",
       "status": "RESERVE",
       "pts": 1,
       "game": "NYI@VGK"
