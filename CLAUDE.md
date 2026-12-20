@@ -104,14 +104,18 @@ would like to make these "re-uppable", so don't remove from code base. Just make
   the lock. On off-week Mondays it's a no-op.
 - **Fantrax sign-in (since 2026-11-24): a saved session first.** From Nov 23 PM Fantrax shows a captcha
   challenge to the runner's password sign-in, and the janitor never tries to get past a captcha. So Brian signs
-  in by hand: `node src/fantrax-cookie.js` on his PC opens a browser at Fantrax's login, waits until he's in,
-  and pipes the session's cookies into the `FANTRAX_COOKIES` secret with `gh secret set` (never written to disk
+  in by hand: `node src/fantrax-cookie.js` on his PC opens his own Chrome (a fresh throwaway profile, nothing driving it) at
+  Fantrax's login, watches the tab's address over Chrome's local debugging port until he's past the login, then
+  connects, checks the session and pipes the session's cookies into the `FANTRAX_COOKIES` secret with `gh secret set` (never written to disk
   or shown). The janitor loads them, checks the session with a `getTeamRosterInfo` call, and only then falls
   back to the password. When both fail, the error says to run the script again. How long a Fantrax session
   lasts: the first one, saved Nov 24, lasted until Dec 19 (about 25 days), so expect to redo it every three
   weeks or so. When it expired the password fallback didn't reach the captcha message: it hung and died on
   "Runtime.callFunctionOn timed out" (Dec 20 06:20Z), so that error after "the saved session has expired" means the same
   thing: run the script.
+  Dec 20 2026: the first version opened Puppeteer's own browser under automation, and Brian couldn't get through
+  Fantrax's reCAPTCHA in it ("Chrome is being controlled by automated test software" is what a captcha is there to
+  stop). The script doesn't hide automation; it just doesn't automate the sign-in.
 - **Trades go in the period after the one they were made in** (Brian, 2026-11-18): the upcoming pass sends
   them to the next period, the locked sweep to the period it mirrors. `createTrade` must use the Commissioner
   Trade page's current shape, `transactionSets: [{ transactions: [{ scorerId, sourceTeamId, destTeamId }] }]`
@@ -346,6 +350,11 @@ Dispatch (from Brian's PowerShell):
 
 ## Change log
 
+- **2026-12-20 (later)** - `fantrax-cookie.js` opens Brian's own Chrome instead of Puppeteer's automated browser: he
+  couldn't pass Fantrax's captcha in the automated one. Chrome starts plain on a throwaway profile; the script polls
+  the debugging port's tab list (no attaching) and connects only once he's past the login. The connect and the cookie
+  read (HttpOnly ones included, through `Storage.getCookies`) checked against a local page; the sign-in itself is
+  Brian's first real run. Lines is green again since the push (16:42Z).
 - **2026-12-20** - Health check (Brian: "Check the health"). Lines had failed every run since Dec 16 ("Daily Faceoff
   listed 0 teams"): DFO renamed the team list (see "The team list" under Lines feed); `df-lines.js` reads the new one and
   keeps the old short names. Checked against the live page (same player shape, `nhlTeams` of 32) and a stand-in DFO in
