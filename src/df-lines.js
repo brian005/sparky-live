@@ -30,6 +30,19 @@ const args = process.argv.slice(2);
 const FORCE = args.includes("--force");
 const OUT = args.includes("--out") ? args[args.indexOf("--out") + 1] : path.join(__dirname, "..", "data", "lines", "latest.json");
 
+// DFO's short names as its pages listed them until Dec 2026 (sortedTeams[].shortName), which Lens and
+// data/lines/latest.json use, keyed by the page slug.
+const TEAM_ABBR = {
+  "anaheim-ducks": "ANA", "boston-bruins": "BOS", "buffalo-sabres": "BUF", "calgary-flames": "CGY",
+  "carolina-hurricanes": "CAR", "chicago-blackhawks": "CHI", "colorado-avalanche": "COL", "columbus-blue-jackets": "CBJ",
+  "dallas-stars": "DAL", "detroit-red-wings": "DET", "edmonton-oilers": "EDM", "florida-panthers": "FLA",
+  "los-angeles-kings": "LA", "minnesota-wild": "MIN", "montreal-canadiens": "MON", "nashville-predators": "NAS",
+  "new-jersey-devils": "NJ", "new-york-islanders": "NYI", "new-york-rangers": "NYR", "ottawa-senators": "OTT",
+  "philadelphia-flyers": "PHI", "pittsburgh-penguins": "PIT", "san-jose-sharks": "SJ", "seattle-kraken": "SEA",
+  "st-louis-blues": "STL", "tampa-bay-lightning": "TB", "toronto-maple-leafs": "TOR", "utah-mammoth": "UTA",
+  "vancouver-canucks": "VAN", "vegas-golden-knights": "VEG", "washington-capitals": "WAS", "winnipeg-jets": "WPG",
+};
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // one page's Next.js data; a 429 / 5xx waits and tries again (Retry-After when given)
@@ -82,12 +95,18 @@ const order = (a, b) => (a.team < b.team ? -1 : a.team > b.team ? 1 : a.name < b
 async function main() {
   const prior = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : null;
   const first = await dfoPage("vancouver-canucks").catch((e) => { throw new Error(`Daily Faceoff's first page didn't load: ${e.message}`); });
-  const teams = (first.sortedTeams || []).map((t) => ({ abbr: t.shortName, slug: t.slug })).filter((t) => t.abbr && t.slug);
+  // Until about Dec 16 2026 every page listed the league as sortedTeams with DFO's short names; now it's nhlTeams
+  // ({ slug, name }), and the pages' own teamAbbreviation is a different set (LAK, MTL, NSH...). Lens matches on the
+  // old short names, so they're kept here by slug (TEAM_ABBR) and the file reads exactly as before.
+  const listed = (first.sortedTeams || []).map((t) => ({ abbr: t.shortName, slug: t.slug }));
+  const teams = (listed.length ? listed : (first.nhlTeams || []).map((t) => ({ abbr: TEAM_ABBR[t.slug], slug: t.slug })))
+    .filter((t) => t.slug).map((t) => ({ ...t, abbr: t.abbr || TEAM_ABBR[t.slug] || null }));
   if (teams.length < 30) throw new Error(`Daily Faceoff listed ${teams.length} teams (expected 32)`);
   const rows = [], failed = [];
   for (const t of teams) {
     try {
       const pp = t.slug === "vancouver-canucks" ? first : (await sleep(PACE_MS), await dfoPage(t.slug));
+      if (!t.abbr) t.abbr = (pp.combinations || {}).teamAbbreviation || t.slug;   // a team new to the league
       const got = summarizeTeam(t.abbr, pp.combinations || {});
       if (!got.length) throw new Error("no lines on the page");
       rows.push(...got);

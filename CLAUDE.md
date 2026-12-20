@@ -108,7 +108,10 @@ would like to make these "re-uppable", so don't remove from code base. Just make
   and pipes the session's cookies into the `FANTRAX_COOKIES` secret with `gh secret set` (never written to disk
   or shown). The janitor loads them, checks the session with a `getTeamRosterInfo` call, and only then falls
   back to the password. When both fail, the error says to run the script again. How long a Fantrax session
-  lasts is not known yet: note it here when it first expires.
+  lasts: the first one, saved Nov 24, lasted until Dec 19 (about 25 days), so expect to redo it every three
+  weeks or so. When it expired the password fallback didn't reach the captcha message: it hung and died on
+  "Runtime.callFunctionOn timed out" (Dec 20 06:20Z), so that error after "the saved session has expired" means the same
+  thing: run the script.
 - **Trades go in the period after the one they were made in** (Brian, 2026-11-18): the upcoming pass sends
   them to the next period, the locked sweep to the period it mirrors. `createTrade` must use the Commissioner
   Trade page's current shape, `transactionSets: [{ transactions: [{ scorerId, sourceTeamId, destTeamId }] }]`
@@ -335,9 +338,19 @@ Dispatch (from Brian's PowerShell):
   sticks, disable `lines.yml` and Lens carries on reading Daily Faceoff itself). The file is rewritten only when a
   row changed or the last read is 5+ h old, so quiet runs commit nothing.
 - Offline test: a stand-in Daily Faceoff (32 pages in the `__NEXT_DATA__` shape) via `DFO_BASE`, `DFO_PACE_MS=0`.
+- The team list (since 2026-12-20): Daily Faceoff's pages dropped `sortedTeams` (which carried the short names the file
+  uses) for `nhlTeams` (`{ slug, name }`) around Dec 16, and the pages' own `teamAbbreviation` is another set (LAK,
+  MTL, NSH, not LA, MON, NAS). `TEAM_ABBR` in `df-lines.js` keeps the old short names by slug so the file and Lens are
+  unchanged; a slug it doesn't know takes the page's abbreviation. Lens's own fallback scraper read `sortedTeams` too,
+  so it is broken the same way until fixed in sparky-lens; it only runs when this file is 8+ h old.
 
 ## Change log
 
+- **2026-12-20** - Health check (Brian: "Check the health"). Lines had failed every run since Dec 16 ("Daily Faceoff
+  listed 0 teams"): DFO renamed the team list (see "The team list" under Lines feed); `df-lines.js` reads the new one and
+  keeps the old short names. Checked against the live page (same player shape, `nhlTeams` of 32) and a stand-in DFO in
+  the new shape (32 of 32 teams, the old codes). The janitor's Dec 20 06:15Z run failed: the saved Fantrax session from
+  Nov 24 had expired (see "Fantrax sign-in"); Brian re-runs `node src/fantrax-cookie.js` before Monday's pre-lock run.
 - **2026-12-14** - Lisa Turtle switched off, and Zack's nightly recap in sparky-lens, with nothing removed (Brian:
   "re-uppable ... Just make inactive"; see "Turning a bot off and on"). `nightly-report.yml` and `sunday-report.yml`
   read the new repo variable `LISA` in "Build args" (shipped from `incoming/`); no script changed. Read first: what
