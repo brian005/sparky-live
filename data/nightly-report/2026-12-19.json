@@ -3,9 +3,7 @@
   "period": 6,
   "games": 9,
   "goals": 56,
-  "notFinal": [
-    "SJS@VAN (LIVE)"
-  ],
+  "notFinal": [],
   "teams": {
     "5c6dwdhkmo319aqw": {
       "eligible": 14,
@@ -33,7 +31,7 @@
       "a2": 0,
       "pp": 2,
       "en": 0,
-      "gp": 8,
+      "gp": 11,
       "games": {
         "CGY@FLA": 1,
         "TBL@TOR": 1,
@@ -51,7 +49,7 @@
       "a2": 5,
       "pp": 1,
       "en": 0,
-      "gp": 9,
+      "gp": 11,
       "games": {
         "CGY@FLA": 1,
         "LAK@CBJ": 2,
@@ -105,7 +103,7 @@
       "a2": 0,
       "pp": 1,
       "en": 0,
-      "gp": 5,
+      "gp": 6,
       "games": {
         "BOS@NJD": 1,
         "STL@WSH": 1
