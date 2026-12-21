@@ -1,0 +1,342 @@
+{
+  "at": "2026-12-21T21:05:05.289Z",
+  "mode": "apply",
+  "periods": [
+    {
+      "f2Period": 1,
+      "fxPeriod": 1,
+      "aliases": [
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486099",
+          "fantrax": "071wp",
+          "name": "Egor Shilov",
+          "fxName": "Yegor Shilov"
+        },
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486049",
+          "fantrax": "06rmq",
+          "name": "JP Hurlbert",
+          "fxName": "J.P. Hurlbert"
+        }
+      ],
+      "unresolved": [],
+      "plan": [],
+      "remaining": []
+    },
+    {
+      "f2Period": 2,
+      "fxPeriod": 2,
+      "aliases": [
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486099",
+          "fantrax": "071wp",
+          "name": "Egor Shilov",
+          "fxName": "Yegor Shilov"
+        },
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486049",
+          "fantrax": "06rmq",
+          "name": "JP Hurlbert",
+          "fxName": "J.P. Hurlbert"
+        }
+      ],
+      "unresolved": [],
+      "plan": [],
+      "remaining": []
+    },
+    {
+      "f2Period": 3,
+      "fxPeriod": 3,
+      "aliases": [
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486099",
+          "fantrax": "071wp",
+          "name": "Egor Shilov",
+          "fxName": "Yegor Shilov"
+        },
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486049",
+          "fantrax": "06rmq",
+          "name": "JP Hurlbert",
+          "fxName": "J.P. Hurlbert"
+        }
+      ],
+      "unresolved": [],
+      "plan": [],
+      "remaining": []
+    },
+    {
+      "f2Period": 4,
+      "fxPeriod": 4,
+      "aliases": [
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486099",
+          "fantrax": "071wp",
+          "name": "Egor Shilov",
+          "fxName": "Yegor Shilov"
+        },
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486049",
+          "fantrax": "06rmq",
+          "name": "JP Hurlbert",
+          "fxName": "J.P. Hurlbert"
+        }
+      ],
+      "unresolved": [],
+      "plan": [],
+      "remaining": []
+    },
+    {
+      "f2Period": 5,
+      "fxPeriod": 5,
+      "aliases": [
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486099",
+          "fantrax": "071wp",
+          "name": "Egor Shilov",
+          "fxName": "Yegor Shilov"
+        },
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486049",
+          "fantrax": "06rmq",
+          "name": "JP Hurlbert",
+          "fxName": "J.P. Hurlbert"
+        }
+      ],
+      "unresolved": [],
+      "plan": [],
+      "remaining": []
+    },
+    {
+      "f2Period": 6,
+      "fxPeriod": 6,
+      "aliases": [
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486099",
+          "fantrax": "071wp",
+          "name": "Egor Shilov",
+          "fxName": "Yegor Shilov"
+        },
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486049",
+          "fantrax": "06rmq",
+          "name": "JP Hurlbert",
+          "fxName": "J.P. Hurlbert"
+        }
+      ],
+      "unresolved": [],
+      "plan": [],
+      "remaining": []
+    },
+    {
+      "f2Period": 7,
+      "fxPeriod": 7,
+      "aliases": [
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486099",
+          "fantrax": "071wp",
+          "name": "Egor Shilov",
+          "fxName": "Yegor Shilov"
+        },
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486049",
+          "fantrax": "06rmq",
+          "name": "JP Hurlbert",
+          "fxName": "J.P. Hurlbert"
+        }
+      ],
+      "unresolved": [],
+      "plan": [
+        "LINEUP Brian's Endless Winter: Alex DeBrincat RESERVE -> ACTIVE",
+        "LINEUP Brian's Endless Winter: Brayden Point RESERVE -> ACTIVE",
+        "LINEUP Brian's Endless Winter: Dylan Larkin RESERVE -> ACTIVE",
+        "LINEUP Brian's Endless Winter: Jagger Firkus MINORS -> ACTIVE",
+        "LINEUP Brian's Endless Winter: Morgan Geekie ACTIVE -> RESERVE",
+        "LINEUP Brian's Endless Winter: Gabriel Vilardi ACTIVE -> RESERVE",
+        "LINEUP Brian's Endless Winter: Pavel Zacha ACTIVE -> RESERVE",
+        "LINEUP Brian's Endless Winter: Nick Schmaltz ACTIVE -> RESERVE",
+        "LINEUP Cmack's PWN: Andrei Svechnikov RESERVE -> ACTIVE",
+        "LINEUP Cmack's PWN: Gabe Perreault RESERVE -> ACTIVE",
+        "LINEUP Cmack's PWN: Gavin McKenna MINORS -> RESERVE",
+        "LINEUP Cmack's PWN: Matvei Gridin ACTIVE -> RESERVE",
+        "LINEUP Cmack's PWN: Michael Misa ACTIVE -> MINORS",
+        "LINEUP Graeme's Downtown Demons: Evgeni Malkin RESERVE -> ACTIVE",
+        "LINEUP Graeme's Downtown Demons: Mark Stone RESERVE -> ACTIVE",
+        "LINEUP Graeme's Downtown Demons: Joel Farabee RESERVE -> ACTIVE",
+        "LINEUP Graeme's Downtown Demons: Trevor Connelly RESERVE -> ACTIVE",
+        "LINEUP Graeme's Downtown Demons: William Nylander ACTIVE -> RESERVE",
+        "LINEUP Graeme's Downtown Demons: Jonathan Lekkerimäki ACTIVE -> RESERVE",
+        "LINEUP Graeme's Downtown Demons: Ryan Nugent-Hopkins ACTIVE -> RESERVE",
+        "LINEUP Graeme's Downtown Demons: Brad Marchand ACTIVE -> RESERVE",
+        "LINEUP Jason's Gaucho Chudpumpers: Artemi Panarin RESERVE -> ACTIVE",
+        "LINEUP Jason's Gaucho Chudpumpers: Liam Ohgren MINORS -> ACTIVE",
+        "LINEUP Jason's Gaucho Chudpumpers: Mikko Rantanen ACTIVE -> RESERVE",
+        "LINEUP Jason's Gaucho Chudpumpers: Roman Kantserov ACTIVE -> RESERVE",
+        "LINEUP Matt's mid tier perpetual projects: Nathan MacKinnon RESERVE -> ACTIVE",
+        "LINEUP Matt's mid tier perpetual projects: Joel Eriksson Ek RESERVE -> ACTIVE",
+        "LINEUP Matt's mid tier perpetual projects: Dylan Guenther ACTIVE -> RESERVE",
+        "LINEUP Matt's mid tier perpetual projects: Aleksander Barkov ACTIVE -> RESERVE",
+        "LINEUP Richie's Meatspinners: Jesper Bratt RESERVE -> ACTIVE",
+        "LINEUP Richie's Meatspinners: Ville Koivunen RESERVE -> ACTIVE",
+        "LINEUP Richie's Meatspinners: Dalibor Dvorsky ACTIVE -> RESERVE",
+        "LINEUP Richie's Meatspinners: Roger McQueen ACTIVE -> RESERVE"
+      ],
+      "results": [
+        {
+          "step": "lineup",
+          "team": "Brian's Endless Winter",
+          "ok": true,
+          "msg": "? changes"
+        },
+        {
+          "step": "lineup",
+          "team": "Cmack's PWN",
+          "ok": true,
+          "msg": "? changes"
+        },
+        {
+          "step": "lineup",
+          "team": "Graeme's Downtown Demons",
+          "ok": true,
+          "msg": "? changes"
+        },
+        {
+          "step": "lineup",
+          "team": "Jason's Gaucho Chudpumpers",
+          "ok": true,
+          "msg": "? changes"
+        },
+        {
+          "step": "lineup",
+          "team": "Matt's mid tier perpetual projects",
+          "ok": true,
+          "msg": "? changes"
+        },
+        {
+          "step": "lineup",
+          "team": "Richie's Meatspinners",
+          "ok": true,
+          "msg": "? changes"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "f2Period": 8,
+      "upcoming": true,
+      "locksAt": "2027-01-04T17:30:00",
+      "fxPeriod": 8,
+      "aliases": [
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486099",
+          "fantrax": "071wp",
+          "name": "Egor Shilov",
+          "fxName": "Yegor Shilov"
+        },
+        {
+          "team": "h13alq00mo319aqw",
+          "f2": "n8486049",
+          "fantrax": "06rmq",
+          "name": "JP Hurlbert",
+          "fxName": "J.P. Hurlbert"
+        }
+      ],
+      "unresolved": [],
+      "plan": [
+        "DROP   Troy Terry from Jason's Gaucho Chudpumpers"
+      ],
+      "results": [
+        {
+          "step": "claimdrop",
+          "tid": "smc5vz9tmo319aqw",
+          "drop": "03rik",
+          "ok": true,
+          "msg": "<b>Troy Terry</b> has been removed from Jason's Gaucho Chudpumpers effective <b>Period 8</b>. (Jan 4/27 - Jan 17/27)."
+        }
+      ],
+      "remaining": []
+    }
+  ],
+  "swept": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "lockTs": "2026-12-21T12:00:00",
+  "upcoming": 8,
+  "standings": [
+    {
+      "id": "smc5vz9tmo319aqw",
+      "team": "Jason's Gaucho Chudpumpers",
+      "f2": 560,
+      "fantrax": 561,
+      "fantraxPrevNight": null,
+      "compared": false,
+      "same": true
+    },
+    {
+      "id": "mo75fhhjmo319aqw",
+      "team": "Graeme's Downtown Demons",
+      "f2": 472,
+      "fantrax": 472,
+      "fantraxPrevNight": null,
+      "compared": false,
+      "same": true
+    },
+    {
+      "id": "5c6dwdhkmo319aqw",
+      "team": "Brian's Endless Winter",
+      "f2": 466,
+      "fantrax": 466,
+      "fantraxPrevNight": null,
+      "compared": false,
+      "same": true
+    },
+    {
+      "id": "lo1c2zefmo319aqw",
+      "team": "Matt's mid tier perpetual projects",
+      "f2": 463,
+      "fantrax": 463,
+      "fantraxPrevNight": null,
+      "compared": false,
+      "same": true
+    },
+    {
+      "id": "djdo03kcmo319aqw",
+      "team": "Cmack's PWN",
+      "f2": 420,
+      "fantrax": 420,
+      "fantraxPrevNight": null,
+      "compared": false,
+      "same": true
+    },
+    {
+      "id": "h13alq00mo319aqw",
+      "team": "Richie's Meatspinners",
+      "f2": 405,
+      "fantrax": 405,
+      "fantraxPrevNight": null,
+      "compared": false,
+      "same": true
+    }
+  ]
+}
