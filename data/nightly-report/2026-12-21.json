@@ -2,10 +2,8 @@
   "date": "2026-12-21",
   "period": 7,
   "games": 5,
-  "goals": 32,
-  "notFinal": [
-    "CAR@VGK (CRIT)"
-  ],
+  "goals": 33,
+  "notFinal": [],
   "teams": {
     "5c6dwdhkmo319aqw": {
       "eligible": 5,
@@ -16,7 +14,7 @@
       "a2": 0,
       "pp": 1,
       "en": 0,
-      "gp": 2,
+      "gp": 4,
       "games": {
         "CAR@VGK": 1
       }
@@ -30,7 +28,7 @@
       "a2": 2,
       "pp": 4,
       "en": 0,
-      "gp": 3,
+      "gp": 5,
       "games": {
         "STL@FLA": 3,
         "CBJ@PHI": 1,
@@ -38,19 +36,19 @@
       }
     },
     "mo75fhhjmo319aqw": {
-      "eligible": 8,
-      "scored": 6,
-      "g": 2,
+      "eligible": 9,
+      "scored": 7,
+      "g": 3,
       "a": 4,
       "a1": 2,
       "a2": 2,
       "pp": 2,
-      "en": 0,
-      "gp": 4,
+      "en": 1,
+      "gp": 8,
       "games": {
         "STL@FLA": 1,
         "CBJ@PHI": 1,
-        "CAR@VGK": 4
+        "CAR@VGK": 5
       }
     },
     "smc5vz9tmo319aqw": {
@@ -236,12 +234,12 @@
     "03jvu": {
       "team": "mo75fhhjmo319aqw",
       "name": "Mitch Marner",
-      "pts": 1,
-      "g": 1,
+      "pts": 2,
+      "g": 2,
       "a1": 0,
       "a2": 0,
       "pp": 0,
-      "en": 0,
+      "en": 1,
       "game": "CAR@VGK"
     },
     "06h8h": {
