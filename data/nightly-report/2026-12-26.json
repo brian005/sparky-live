@@ -2,12 +2,8 @@
   "date": "2026-12-26",
   "period": 7,
   "games": 11,
-  "goals": 64,
-  "notFinal": [
-    "VAN@CGY (CRIT)",
-    "UTA@LAK (CRIT)",
-    "VGK@SJS (CRIT)"
-  ],
+  "goals": 65,
+  "notFinal": [],
   "teams": {
     "5c6dwdhkmo319aqw": {
       "eligible": 15,
@@ -36,7 +32,7 @@
       "a2": 6,
       "pp": 3,
       "en": 0,
-      "gp": 9,
+      "gp": 11,
       "games": {
         "TBL@FLA": 1,
         "NYI@BOS": 1,
@@ -56,7 +52,7 @@
       "a2": 2,
       "pp": 3,
       "en": 0,
-      "gp": 7,
+      "gp": 12,
       "games": {
         "TBL@FLA": 1,
         "NYI@BOS": 1,
@@ -67,22 +63,22 @@
       }
     },
     "smc5vz9tmo319aqw": {
-      "eligible": 14,
-      "scored": 11,
+      "eligible": 15,
+      "scored": 12,
       "g": 5,
-      "a": 6,
-      "a1": 4,
+      "a": 7,
+      "a1": 5,
       "a2": 2,
       "pp": 3,
-      "en": 0,
-      "gp": 8,
+      "en": 1,
+      "gp": 10,
       "games": {
         "TBL@FLA": 1,
         "NYI@BOS": 2,
         "NJD@BUF": 4,
         "WPG@MIN": 1,
         "CBJ@WSH": 2,
-        "UTA@LAK": 1
+        "UTA@LAK": 2
       }
     },
     "lo1c2zefmo319aqw": {
@@ -94,7 +90,7 @@
       "a2": 2,
       "pp": 2,
       "en": 0,
-      "gp": 8,
+      "gp": 9,
       "games": {
         "TBL@FLA": 3,
         "NJD@BUF": 1,
@@ -111,7 +107,7 @@
       "a2": 2,
       "pp": 3,
       "en": 0,
-      "gp": 7,
+      "gp": 9,
       "games": {
         "NJD@BUF": 1,
         "PIT@CAR": 2,
@@ -532,12 +528,12 @@
     "03bfj": {
       "team": "smc5vz9tmo319aqw",
       "name": "Artemi Panarin",
-      "pts": 1,
+      "pts": 2,
       "g": 0,
-      "a1": 0,
+      "a1": 1,
       "a2": 1,
       "pp": 1,
-      "en": 0,
+      "en": 1,
       "game": "UTA@LAK"
     },
     "06h8h": {
