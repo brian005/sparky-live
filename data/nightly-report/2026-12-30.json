@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-30",
+  "period": 7,
+  "games": 5,
+  "goals": 26,
+  "notFinal": [
+    "TOR@LAK (CRIT)"
+  ],
+  "teams": {
+    "5c6dwdhkmo319aqw": {
+      "eligible": 4,
+      "scored": 4,
+      "g": 2,
+      "a": 2,
+      "a1": 2,
+      "a2": 0,
+      "pp": 2,
+      "en": 0,
+      "gp": 5,
+      "games": {
+        "EDM@BOS": 3,
+        "TOR@LAK": 1
+      }
+    },
+    "djdo03kcmo319aqw": {
+      "eligible": 7,
+      "scored": 4,
+      "g": 2,
+      "a": 2,
+      "a1": 0,
+      "a2": 2,
+      "pp": 2,
+      "en": 1,
+      "gp": 5,
+      "games": {
+        "WSH@NYI": 1,
+        "BUF@FLA": 2,
+        "EDM@BOS": 1
+      }
+    },
+    "mo75fhhjmo319aqw": {
+      "eligible": 6,
+      "scored": 3,
+      "g": 0,
+      "a": 3,
+      "a1": 2,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "gp": 2,
+      "games": {
+        "WSH@NYI": 1,
+        "BUF@FLA": 1,
+        "TOR@LAK": 1
+      }
+    },
+    "smc5vz9tmo319aqw": {
+      "eligible": 6,
+      "scored": 5,
+      "g": 1,
+      "a": 4,
+      "a1": 2,
+      "a2": 2,
+      "pp": 2,
+      "en": 0,
+      "gp": 5,
+      "games": {
+        "BUF@FLA": 1,
+        "EDM@BOS": 2,
+        "SEA@VAN": 1,
+        "TOR@LAK": 1
+      }
+    },
+    "lo1c2zefmo319aqw": {
+      "eligible": 3,
+      "scored": 2,
+      "g": 1,
+      "a": 1,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "gp": 1,
+      "games": {
+        "BUF@FLA": 1,
+        "TOR@LAK": 1
+      }
+    },
+    "h13alq00mo319aqw": {
+      "eligible": 3,
+      "scored": 2,
+      "g": 1,
+      "a": 1,
+      "a1": 0,
+      "a2": 1,
+      "pp": 1,
+      "en": 0,
+      "gp": 4,
+      "games": {
+        "BUF@FLA": 1,
+        "SEA@VAN": 1
+      }
+    }
+  },
+  "players": {
+    "06gk0": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Matthew Schaefer",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "WSH@NYI"
+    },
+    "06fzv": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Cole Hutson",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 1,
+      "en": 0,
+      "game": "WSH@NYI"
+    },
+    "060jl": {
+      "team": "h13alq00mo319aqw",
+      "name": "Jiri Kulich",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 1,
+      "en": 0,
+      "game": "BUF@FLA"
+    },
+    "05ylt": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Zach Benson",
+      "pts": 2,
+      "g": 1,
+      "a1": 0,
+      "a2": 1,
+      "pp": 1,
+      "en": 0,
+      "game": "BUF@FLA"
+    },
+    "042t5": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Tage Thompson",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "BUF@FLA"
+    },
+    "04kyh": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Brady Tkachuk",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "BUF@FLA"
+    },
+    "03uzr": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Matthew Tkachuk",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "BUF@FLA"
+    },
+    "04lc0": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Evan Bouchard",
+      "pts": 2,
+      "g": 1,
+      "a1": 1,
+      "a2": 0,
+      "pp": 1,
+      "en": 0,
+      "game": "EDM@BOS"
+    },
+    "02un4": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Connor McDavid",
+      "pts": 2,
+      "g": 0,
+      "a1": 0,
+      "a2": 2,
+      "pp": 2,
+      "en": 0,
+      "game": "EDM@BOS"
+    },
+    "02yjl": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Leon Draisaitl",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 1,
+      "en": 0,
+      "game": "EDM@BOS"
+    },
+    "04uqa": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Vasily Podkolzin",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 1,
+      "game": "EDM@BOS"
+    },
+    "05ym6": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Liam Ohgren",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "SEA@VAN"
+    },
+    "04o0g": {
+      "team": "h13alq00mo319aqw",
+      "name": "Marco Rossi",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "SEA@VAN"
+    },
+    "03rag": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Jack Roslovic",
+      "pts": 1,
+      "g": 1,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "TOR@LAK"
+    },
+    "03jxy": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Auston Matthews",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "TOR@LAK"
+    },
+    "04qy5": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Kirill Marchenko",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "TOR@LAK"
+    },
+    "03bfj": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Artemi Panarin",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "TOR@LAK"
+    }
+  },
+  "bench": {
+    "06maz": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Ilya Protas",
+      "status": "RESERVE",
+      "pts": 2,
+      "game": "WSH@NYI"
+    },
+    "02un5": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Sam Reinhart",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "BUF@FLA"
+    },
+    "02un7": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Aleksander Barkov",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "BUF@FLA"
+    },
+    "02422": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Ryan Nugent-Hopkins",
+      "status": "RESERVE",
+      "pts": 2,
+      "game": "EDM@BOS"
+    },
+    "065d1": {
+      "team": "h13alq00mo319aqw",
+      "name": "Matthew Wood",
+      "status": "MINORS",
+      "pts": 1,
+      "game": "SEA@VAN"
+    },
+    "01c12": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "John Tavares",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "TOR@LAK"
+    },
+    "062h5": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Gavin McKenna",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "TOR@LAK"
+    }
+  }
+}
