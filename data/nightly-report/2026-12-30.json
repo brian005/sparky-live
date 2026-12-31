@@ -3,9 +3,7 @@
   "period": 7,
   "games": 5,
   "goals": 26,
-  "notFinal": [
-    "TOR@LAK (CRIT)"
-  ],
+  "notFinal": [],
   "teams": {
     "5c6dwdhkmo319aqw": {
       "eligible": 4,
@@ -16,7 +14,7 @@
       "a2": 0,
       "pp": 2,
       "en": 0,
-      "gp": 5,
+      "gp": 6,
       "games": {
         "EDM@BOS": 3,
         "TOR@LAK": 1
@@ -47,7 +45,7 @@
       "a2": 1,
       "pp": 0,
       "en": 0,
-      "gp": 2,
+      "gp": 4,
       "games": {
         "WSH@NYI": 1,
         "BUF@FLA": 1,
@@ -63,7 +61,7 @@
       "a2": 2,
       "pp": 2,
       "en": 0,
-      "gp": 5,
+      "gp": 6,
       "games": {
         "BUF@FLA": 1,
         "EDM@BOS": 2,
@@ -80,7 +78,7 @@
       "a2": 1,
       "pp": 0,
       "en": 0,
-      "gp": 1,
+      "gp": 2,
       "games": {
         "BUF@FLA": 1,
         "TOR@LAK": 1
