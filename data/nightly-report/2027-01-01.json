@@ -1,0 +1,230 @@
+{
+  "date": "2027-01-01",
+  "period": 7,
+  "games": 5,
+  "goals": 25,
+  "notFinal": [],
+  "teams": {
+    "5c6dwdhkmo319aqw": {
+      "eligible": 2,
+      "scored": 2,
+      "g": 0,
+      "a": 2,
+      "a1": 1,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "gp": 4,
+      "games": {
+        "MIN@PIT": 2
+      }
+    },
+    "djdo03kcmo319aqw": {
+      "eligible": 1,
+      "scored": 0,
+      "g": 0,
+      "a": 0,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "gp": 3,
+      "games": {}
+    },
+    "mo75fhhjmo319aqw": {
+      "eligible": 1,
+      "scored": 0,
+      "g": 0,
+      "a": 0,
+      "a1": 0,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "gp": 2,
+      "games": {}
+    },
+    "smc5vz9tmo319aqw": {
+      "eligible": 8,
+      "scored": 7,
+      "g": 2,
+      "a": 5,
+      "a1": 3,
+      "a2": 2,
+      "pp": 0,
+      "en": 1,
+      "gp": 6,
+      "games": {
+        "BOS@CHI": 1,
+        "NJD@ANA": 2,
+        "PHI@SJS": 1,
+        "MIN@PIT": 3
+      }
+    },
+    "lo1c2zefmo319aqw": {
+      "eligible": 5,
+      "scored": 2,
+      "g": 1,
+      "a": 1,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "gp": 4,
+      "games": {
+        "FLA@NSH": 2
+      }
+    },
+    "h13alq00mo319aqw": {
+      "eligible": 3,
+      "scored": 3,
+      "g": 0,
+      "a": 3,
+      "a1": 3,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "gp": 6,
+      "games": {
+        "BOS@CHI": 3
+      }
+    }
+  },
+  "players": {
+    "03uzr": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Matthew Tkachuk",
+      "pts": 2,
+      "g": 1,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "FLA@NSH"
+    },
+    "05m17": {
+      "team": "h13alq00mo319aqw",
+      "name": "Frank Nazar",
+      "pts": 2,
+      "g": 0,
+      "a1": 2,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "BOS@CHI"
+    },
+    "04zj5": {
+      "team": "h13alq00mo319aqw",
+      "name": "JJ Peterka",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "BOS@CHI"
+    },
+    "03d12": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "David Pastrnak",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "BOS@CHI"
+    },
+    "04bdb": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Jack Hughes",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "NJD@ANA"
+    },
+    "05rjd": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Cutter Gauthier",
+      "pts": 1,
+      "g": 0,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 0,
+      "game": "NJD@ANA"
+    },
+    "05gvo": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Matvei Michkov",
+      "pts": 1,
+      "g": 0,
+      "a1": 0,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "PHI@SJS"
+    },
+    "03rh3": {
+      "team": "5c6dwdhkmo319aqw",
+      "name": "Kirill Kaprizov",
+      "pts": 2,
+      "g": 0,
+      "a1": 1,
+      "a2": 1,
+      "pp": 0,
+      "en": 0,
+      "game": "MIN@PIT"
+    },
+    "04lbz": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Quinn Hughes",
+      "pts": 3,
+      "g": 2,
+      "a1": 1,
+      "a2": 0,
+      "pp": 0,
+      "en": 1,
+      "game": "MIN@PIT"
+    }
+  },
+  "bench": {
+    "004jl": {
+      "team": "mo75fhhjmo319aqw",
+      "name": "Brad Marchand",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "FLA@NSH"
+    },
+    "0644e": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Oliver Moore",
+      "status": "MINORS",
+      "pts": 2,
+      "game": "BOS@CHI"
+    },
+    "05y3a": {
+      "team": "lo1c2zefmo319aqw",
+      "name": "Leo Carlsson",
+      "status": "RESERVE",
+      "pts": 1,
+      "game": "NJD@ANA"
+    },
+    "061im": {
+      "team": "djdo03kcmo319aqw",
+      "name": "Michael Misa",
+      "status": "MINORS",
+      "pts": 1,
+      "game": "PHI@SJS"
+    },
+    "05rjg": {
+      "team": "smc5vz9tmo319aqw",
+      "name": "Danila Yurov",
+      "status": "MINORS",
+      "pts": 1,
+      "game": "MIN@PIT"
+    }
+  }
+}
